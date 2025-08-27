@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="description" content="LabWork 3" />
+  <meta name="keywords" content="HTML, Form, tags" />
+  <meta name="author" content="Wong Joe Yee"  />
+  <title>CWA Help Desk Appointment</title>
+</head>
+<body>
+<a href="https://www.swin.edu.au">
+<img src="logo.png" alt="Swinburne University Logo">
+</a>
+<h1>CWA Help Desk Appointment</h1>
+<p>
+	The Help Desk is located in ATC620. Open 10.30 to 19.00 Monday to Friday <br>
+	<br>
+	Check Blackboard for when CWA tutors will be there.
+</p>
+<form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
+	<fieldset>
+		<legend>Student details</legend>
+			<p><label for="stu_ID">Student ID</label> 
+				<input type="text" name= "stu_ID" id="stu_ID" maxlength="10" size="10" pattern="\d{7,10}" required="required"/>
+			</p>
+			<label for="Given_Name">Given Name
+				<input type="text" name="Given_Name" id="Given_Name" maxlength="15" size="15" pattern="[A-Za-z]+" required />
+			</label>
+
+			<label for="Family_Name" style="margin-left: 20px;">Family Name
+				<input type="text" name="Family_Name" id="Family_Name" maxlength="15" size="15" pattern="[A-Za-z]+" required /><br>
+			</label>
+			<br>
+
+	</fieldset>
+	<fieldset>
+		<legend>Your unit</legend>
+			<p><input type="radio" id="COS10011" name="COS10011" value="COS10011" required="required"/>
+				<label for="COS10011">COS10011</label> 
+				<input type="radio" id="COS60004" name="COS60004" value="COS60004" required="required"/>
+				<label for="COS60004">COS60004</label> 
+				<input type="radio" id="COS60007" name="COS60007" value="COS60007" required="required"/>
+				<label for="COS60007">COS60007</label> 
+			</p>
+			<p><label for="tutor">Your Tutor</label> 
+			<select name="tutor" id="tutor" required="required">
+				<option value="">Please Select</option>
+				<option value="Mr.Ang">Mr.CHEE HUEI ANG</option>			
+				<option value="Ms.Siti">Ms.SITI HAWA</option>
+				<option value="Ms.Pawani">Ms.PAWANI T.RASARATNAM</option>
+				<option value="Mr.Shanmuga">Mr.SHANMUGA ASAMY</option>
+			</select>
+			</p>
+	</fieldset>
+	<fieldset>
+		<legend>Issue</legend>
+			<p><label for="HTML">HTML</label> 
+				<input type="checkbox" id="HTML" name="category[]" value="HTML" checked="checked"/>
+				<label for="CSS">CSS</label> 
+				<input type="checkbox" id="CSS" name="category[]" value="CSS"/>
+				<label for="JavaScript">JavaScript</label> 
+				<input type="checkbox" id="JavaScript" name="category[]" value="JavaScript"/>
+				<label for="PHP">PHP</label> 
+				<input type="checkbox" id="PHP" name="category[]" value="PHP"/>
+				<label for="MySQL">MySQL</label> 
+				<input type="checkbox" id="MySQL" name="category[]" value="MySQL"/>
+			</p>
+				
+			<p><label>Description of Issue<br/>
+		    <textarea name="description" rows="5" cols="40">Write description of your problem here...</textarea>
+	        </label>
+			</p>
+
+	</fieldset>
+	<fieldset>
+		<legend>Preferred Date/Time</legend>
+			<p><label for="date">Date</label> 
+				<input type="text" name= "date" id="date" placeholder="dd-mm-yyyy"/>
+			</p>
+			<p><label for="time">Time</label> 
+				<input type="text" name= "time" id="time" placeholder="00:00"/>
+			</p>
+	</fieldset>	
+	<input type= "submit" value="Book"/>
+	<input type= "reset" value="Reset form"/>
+</form>
+</body>
+</html>
+
